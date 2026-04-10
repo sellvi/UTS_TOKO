@@ -61,6 +61,7 @@ $data = getProduk($conn);
                     <th>Nama</th>
                     <th>Harga</th>
                     <th>Stok</th>
+                    <th>Deskripsi</th>
                     <th>Aksi</th>
                 </tr>
             </thead>
@@ -72,6 +73,7 @@ $data = getProduk($conn);
                     <td><?= $row['nama_produk']; ?></td>
                     <td>Rp <?= number_format($row['harga'], 0, ',', '.'); ?></td>
                     <td><?= $row['stok']; ?></td>
+                    <td><?= substr($row['deskripsi'], 0, 50); ?>...</td>
                     <td>
                         <a href="edit.php?id=<?= $row['id_produk']; ?>" class="btn btn-warning btn-sm">Edit</a>
 
